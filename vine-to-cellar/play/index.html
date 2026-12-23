@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vine to Cellar · Idle Winery</title>
+<meta name="theme-color" content="#24101e"><meta name="description" content="Grow a vineyard, craft your own blend and build a family winery. Free on the App Store.">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Vine to Cellar · Idle Winery"><meta property="og:image" content="https://ensgltepe.github.io/vine-to-cellar/play/harvest.jpg">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#fff4db;background:radial-gradient(ellipse at top,#592335,#200e1d 72%);min-height:100vh;font:16px/1.45 system-ui,sans-serif}
+main{width:min(100%,640px);margin:auto;overflow:hidden;background:#2a1021;min-height:100svh}
+header{display:flex;align-items:center;padding:14px 5%;gap:12px}
+header img{border-radius:14px}strong{display:block;font-size:18px;letter-spacing:-.45px}small{color:#f3d5af;font-weight:600}
+select{margin-left:auto;border:1px solid #ffffff42;border-radius:24px;background:#411b31;color:inherit;padding:9px;font:inherit;font-size:13px;max-width:32%}
+figure{margin:0;height:clamp(185px,37svh,420px);position:relative}
+figure img{height:100%;width:100%;object-fit:cover;object-position:50% 46%;display:block}
+figure:after{position:absolute;content:"";inset:0;background:linear-gradient(0deg,#2a1021,transparent 36%)}
+article{text-align:center;position:relative;padding:0 6%;margin-top:-25px}
+h1{font:700 clamp(32px,8vw,48px)/1.04 Georgia,serif;letter-spacing:-1.2px;margin:0;text-wrap:balance}
+p{max-width:440px;margin:14px auto 20px;text-wrap:pretty;color:#f9dfca}
+#download{display:inline-flex;justify-content:center;align-items:center;gap:10px;width:min(100%,390px);background:linear-gradient(#ffe69b,#ffbe49);padding:16px 10px;border-radius:18px;box-shadow:0 4px #ae6028;color:#41132b;font-weight:800;text-decoration:none;font-size:18px}
+#download:active{transform:translateY(2px)}aside{margin:18px auto;color:#e3c5b9;font-size:13px;max-width:365px}
+footer{padding:8px 0 max(26px,env(safe-area-inset-bottom));display:flex;gap:25px;justify-content:center}footer a{color:#ffdba0;font-size:14px;text-underline-offset:4px}
+@media(min-width:700px){main{box-shadow:0 0 80px #16071299}}
+@media(max-height:700px){figure{height:30svh}p{margin:10px auto 15px;font-size:15px}h1{font-size:31px}}
+</style></head><body>
+<main>
+<header><img src="icon.png" width="52" height="52" alt=""><div><strong>Vine to Cellar</strong><small>Idle Winery</small></div>
+<select aria-label="Language"><option value="en">English</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="it">Italiano</option><option value="es">Español</option><option value="pt">Português</option></select></header>
+<figure><img src="harvest.jpg" fetchpriority="high" alt=""></figure>
+<article>
+<h1>Grow your own vineyard</h1>
+<p>Pick your first grapes, blend your wine and decide when to bottle it. Build a family winery, season by season.</p>
+<a id="download" href="https://apps.apple.com/app/id6850331448"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Get it on the App Store</span></a>
+<aside>Free with in-app purchases. Play in English or Turkish.</aside>
+<footer><a href="../help/">Support</a><a href="../help/privacy.html">Privacy</a></footer>
+</article></main>
+<script>
+const fields=[...document.querySelectorAll('h1,p,span,aside,footer a')];
+const copy={
+en:fields.map(el=>el.textContent),
+tr:['Kendi bağını kur','İlk üzümlerini topla, kendi harmanını yarat ve şarabını ne zaman şişeleyeceğine karar ver. Aile bağını mevsim mevsim büyüt.','App Store’dan indir','Ücretsiz, uygulama içi satın alımlar içerir. Oyun Türkçe ve İngilizce oynanabilir.','Destek','Gizlilik'],
+de:['Dein eigener Weinberg','Ernte deine ersten Trauben, kreiere eine Cuvée und entscheide, wann du sie abfüllst. Baue dein Familienweingut auf.','Im App Store laden','Kostenlos mit In-App-Käufen. Spiel auf Englisch und Türkisch.','Hilfe','Datenschutz'],
+fr:['Crée ton vignoble','Récolte tes premiers raisins, crée ton assemblage et choisis le moment de la mise en bouteille. Fais grandir le domaine familial au fil des saisons.','Télécharger sur l’App Store','Gratuit avec achats intégrés. Jeu en anglais et en turc.','Assistance','Confidentialité'],
+it:['Crea il tuo vigneto','Raccogli i primi grappoli, crea il tuo blend e decidi quando imbottigliare. Fai crescere la cantina di famiglia stagione dopo stagione.','Scarica su App Store','Gratis con acquisti in-app. Gioco in inglese e turco.','Assistenza','Privacy'],
+es:['Crea tu propio viñedo','Cosecha tus primeras uvas, crea tu mezcla y decide cuándo embotellar. Haz crecer la bodega familiar con cada estación.','Descargar en el App Store','Gratis con compras dentro de la app. Juego en inglés y turco.','Ayuda','Privacidad'],
+pt:['Crie seu vinhedo','Colha as primeiras uvas, crie seu corte e decida quando engarrafar. Expanda a vinícola da família a cada estação.','Baixar na App Store','Grátis com compras no app. Jogo em inglês e turco.','Suporte','Privacidade']};
+const menu=document.querySelector('select');
+function show(lang){
+ menu.value=document.documentElement.lang=lang;
+ fields.forEach((el,i)=>el.textContent=copy[lang][i]);
+ fields[4].href=lang==='tr'?'../help/index.tr.html':'../help/';
+ fields[5].href=lang==='tr'?'../help/privacy.tr.html':'../help/privacy.html';
+}
+const args=new URLSearchParams(location.search);
+show([args.get('lang'),...(navigator.languages||[navigator.language])].map(x=>(x||'').toLowerCase().split('-')[0]).find(x=>Object.prototype.hasOwnProperty.call(copy,x))||'en');
+menu.onchange=()=>show(menu.value);
+</script></body></html>
