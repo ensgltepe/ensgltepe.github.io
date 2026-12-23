@@ -97,7 +97,11 @@ function show(lang){
  const labels={en:['Free on the App Store','Get'],tr:['App Store’da ücretsiz','İndir'],es:['Gratis en App Store','Descargar'],pt:['Grátis na App Store','Baixar'],de:['Gratis im App Store','Laden'],fr:['Gratuit sur l’App Store','Obtenir'],it:['Gratis su App Store','Scarica']}[lang];
  install.querySelector('small').textContent=labels[0];
  install.querySelector('em').textContent=labels[1];
- install.href=args.get('utm_campaign')==='vtc_tr'?'https://apps.apple.com/tr/app/vine-to-cellar-idle-winery/id6850331448':'https://apps.apple.com/app/id6850331448';
+ // Keep the original ad group when the visitor changes the page language.
+ const campaign=args.get('utm_campaign')||'';
+ if(args.get('utm_source')==='meta' && /^vtc_[a-z0-9_]{1,20}$/i.test(campaign)){
+   install.href='https://apps.apple.com/app/apple-store/id6850331448?pt=129591101&ct=meta_'+campaign.toLowerCase()+'&mt=8';
+ }
  menu.value=document.documentElement.lang=lang;
  fields.forEach((el,i)=>el.textContent=copy[lang][i]);
  document.getElementById('soon').textContent=languages[lang][0];
